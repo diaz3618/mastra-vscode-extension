@@ -1,1 +1,1 @@
-# mastra-vscode-extension
+# voltagent-vscode-extension
